@@ -5,6 +5,8 @@
 
 ## 事件
 
+- 2026-12-01 [Ingest] projects/jingmate — 新增 评测集-战略竞争分析报告.md（v1 草稿）：战略分析师视角，估值、投资回报这类金融视角算跑题；评分卡 5 维 × 20 分（对比结构 / 差距量化 / 归因 / 趋势与拐点 / 行动指向），另有数错、口径混用、无来源、编造、视角跑题等扣分项；24 题分 6 类，只用竞Mate 已接入的数据源（Xsignal / QM / GenAI / SensorTower / Similarweb / 画像 / 留存 / 大盘）；F 类专考设备口径（Xsignal device=0 为 Android+iOS，GenAI device=0 为 PC）、拒答营收估值、数据缺失和批量导出；overview 加链接（Ducc）
+
 - 2026-10-10 [Distill] knowledge/ + projects/jingguan — 技术团队承接战略讨论沉淀：新增复利页《方法-技术团队杠杆承接上级OKR》(method, source=jingguan)——技术团队挂战略下别任务承接、做杠杆承接+价值链上移(把技术折算成上级货币/KR主语换货币/摆翻译表对齐考核)，2027 落地为三座桥(洞见引擎/数据底座/投资弹药)+提效；回写 jingguan/lessons L5，链到《lesson-基础设施型团队的战功困境》《方法-跑通到押注的三道闸》，更新 INDEX（Ducc）
 
 - 2026-10-10 [Distill] knowledge/ + projects/jingguan — 抓取中台方向讨论沉淀：新增复利页《lesson-基础设施型团队的战功困境》(lesson, source=jingguan)——基础设施/协作方团队稳但随上游大盘(百度APP)衰落、果实被下游摘、战功难归属，解法=守成榨成本当养人田+出彩押命脉自主线(竞观/竞Mate)+三线不必都出彩；回写 jingguan/lessons L4，链到《方法-跑通到押注的三道闸》《参考-2027AI发展趋势预判》，更新 INDEX（Ducc）

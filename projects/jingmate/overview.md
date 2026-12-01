@@ -26,4 +26,4 @@ tags: [竞Mate, 竞品观察室, AI产品, 评测, Harness]
 status / decisions / progress-log / next-steps 由源项目会话按需回填。
 
 ## 相关（复利资产）
-[[方法-AI产品对标追赶的评测驱动]] · [[参考-2027AI发展趋势预判]] · [[jingguan]]
+[[方法-AI产品对标追赶的评测驱动]] · [[参考-2027AI发展趋势预判]] · [[jingguan]] · [报告评测集（战略分析师视角）](评测集-战略竞争分析报告.md)
